@@ -117,4 +117,4 @@ Monitor EC2 CPU usage & logs.
 
 Send a notification using SNS after each successful scrape.
 
-Use CloudWatch to trigger alerts if scraping fails.
+Use CloudWatch to trigger alerts if scraping fails
