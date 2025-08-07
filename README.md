@@ -1,4 +1,4 @@
-# Serverless-Image-Resizer-using-AWS-Lambda-and-S3
+Serverless-Image-Resizer-using-AWS-Lambda-and-S3
 Automatically resize images uploaded to an S3 bucket using a serverless function (AWS Lambda) and store the resized images in another bucket or folder — no EC2, no server maintenance.
 🧩 Steps to Complete the Project:
 
